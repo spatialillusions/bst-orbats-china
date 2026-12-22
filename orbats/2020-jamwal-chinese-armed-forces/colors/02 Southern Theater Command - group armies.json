@@ -1,0 +1,322 @@
+{
+  "options": {
+    "sidc": "130310002612000000000000000156",
+    "uniqueDesignation": "Southern Theater Command - group armies",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310002212000000000000000000",
+        "uniqueDesignation": "74th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "1st Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "16th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "125th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "132nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "154th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "163rd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Uncertain",
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813030000000000000000",
+            "uniqueDesignation": "74th Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813010200000000000000",
+            "uniqueDesignation": "74th Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001800000000620000000000",
+            "uniqueDesignation": "74th Joint Logistics Support Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001814070009000000000000",
+            "uniqueDesignation": "74th Engineering Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812170000000000000000",
+            "uniqueDesignation": "74th Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310002212000000000000000000",
+        "uniqueDesignation": "75th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "18th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Uncertain",
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "31st Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "32nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "42nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "122nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812000000000000000000",
+            "uniqueDesignation": "123rd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813030000000000000000",
+            "uniqueDesignation": "75th Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813010200000000000000",
+            "uniqueDesignation": "75th Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001800000000620000000000",
+            "uniqueDesignation": "75th Joint Logistics Support Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001814070009000000000000",
+            "uniqueDesignation": "75th Engineering Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812170000000000000000",
+            "uniqueDesignation": "75th Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812110047000000000000",
+            "uniqueDesignation": "121st Air Assault",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Type uncertain",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,141 @@
+{
+  "options": {
+    "sidc": "130310001812110000000000000156",
+    "uniqueDesignation": "Light combined arms brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#5baa5b",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "Motorised Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "Motorised Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "Motorised Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "Motorised Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612130000000000000000",
+        "uniqueDesignation": "Reconnaissance Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001613030100000000000000",
+        "uniqueDesignation": "Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001613010200000000000000",
+        "uniqueDesignation": "Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612000000000000000000",
+        "uniqueDesignation": "Operational Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001600000000620000000000",
+        "uniqueDesignation": "Service Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#d97600"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

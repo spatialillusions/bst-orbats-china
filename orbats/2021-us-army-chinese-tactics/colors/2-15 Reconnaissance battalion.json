@@ -1,0 +1,79 @@
+{
+  "options": {
+    "sidc": "130310001612130000000000000156",
+    "uniqueDesignation": "Reconnaissance battalion",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#5baa5b",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512130000000000000000",
+        "uniqueDesignation": "Mounted Reconnaissance Troop",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512130000000000000000",
+        "uniqueDesignation": "Mounted Reconnaissance Troop",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001500000050000000000000",
+        "uniqueDesignation": "Battlefield Surveillance Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512190000000000000000",
+        "uniqueDesignation": "UAS Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

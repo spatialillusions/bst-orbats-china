@@ -1,0 +1,102 @@
+{
+  "options": {
+    "sidc": "130310000012000000000000000156",
+    "uniqueDesignation": "CMC Joint Operations Command Center",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310002612000000000000000000",
+        "uniqueDesignation": "Theater Joint Operations Command Center",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Land Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000017010000000000000000",
+            "uniqueDesignation": "Maritime Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#66c6f0"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000012070000000000000000",
+            "uniqueDesignation": "Air Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000013070000000000000000",
+            "uniqueDesignation": "Conventional Missile Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000000000000620000000000",
+            "uniqueDesignation": "Joint Logistics Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Multidomain Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

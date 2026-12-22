@@ -1,0 +1,335 @@
+{
+  "options": {
+    "sidc": "130310002612000000000000000156",
+    "uniqueDesignation": "Tibet Military District - selected formations",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310001812110000000000000000",
+        "uniqueDesignation": "52nd Mountain Motorised Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Mountain unit 77675",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001713030000000000000000",
+            "uniqueDesignation": "Artillery Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Unit 77678",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "1st Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "2nd Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "3rd Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "4th Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310001812110000000000000000",
+        "uniqueDesignation": "53rd Mountain Motorised Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Mountain unit 77680",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001713030000000000000000",
+            "uniqueDesignation": "Artillery Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Unit 77683",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "1st Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "2nd Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "3rd Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612110000000000000000",
+            "uniqueDesignation": "4th Infantry Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310001812110200000000000000",
+        "uniqueDesignation": "54th Mechanised Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001813030000000000000000",
+        "uniqueDesignation": "308th Artillery Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "1st Independent Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "2nd Independent Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "3rd Independent Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "4th Independent Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110000000000000000",
+        "uniqueDesignation": "5th Independent Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "1st Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "2nd Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "3rd Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "4th Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "5th Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "6th Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001712110000000000000000",
+        "uniqueDesignation": "9th Border Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

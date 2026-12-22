@@ -1,0 +1,264 @@
+{
+  "options": {
+    "sidc": "130610000012000000000000000156",
+    "uniqueDesignation": "Chinese armed forces - national structure",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "additionalInformation": "CCP Politburo",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012000000000000000000",
+        "uniqueDesignation": "Central Military Commission",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Departments and commissions",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Services",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610000012000000000000000000",
+                "uniqueDesignation": "Army",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610000013070000000000000000",
+                "uniqueDesignation": "Rocket Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610000017010000000000000000",
+                "uniqueDesignation": "Navy",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130610002212110100000000000000",
+                    "uniqueDesignation": "Marine Corps",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            },
+            {
+              "options": {
+                "sidc": "130610000012070000000000000000",
+                "uniqueDesignation": "Air Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130610002212110000000100000000",
+                    "uniqueDesignation": "Airborne Corps",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Theater commands",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610002612000000000000000000",
+                "uniqueDesignation": "Eastern Theater Command",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610002612000000000000000000",
+                "uniqueDesignation": "Southern Theater Command",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610002612000000000000000000",
+                "uniqueDesignation": "Western Theater Command",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610002612000000000000000000",
+                "uniqueDesignation": "Northern Theater Command",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610002612000000000000000000",
+                "uniqueDesignation": "Central Theater Command",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Supporting arms",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610000012000000000000000000",
+                "uniqueDesignation": "Cyberspace Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610000011100000000000000000",
+                "uniqueDesignation": "Information Support Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610000012000000000000000000",
+                "uniqueDesignation": "Military Aerospace Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610000000000000620000000000",
+                "uniqueDesignation": "Joint Logistics Support Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "People’s Armed Police",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610000017010000000000000000",
+                "uniqueDesignation": "Coast Guard",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130610000012110000000000000000",
+            "uniqueDesignation": "Militia",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610000017010000000000000000",
+                "uniqueDesignation": "Maritime Militia",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,105 @@
+{
+  "options": {
+    "sidc": "130610000012070000000000000156",
+    "uniqueDesignation": "Central theater - air formations",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "19th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "43rd Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "44th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "53rd Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "55th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "56th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "70th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "71st Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812080000000000000000",
+        "uniqueDesignation": "72nd Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,298 @@
+{
+  "options": {
+    "sidc": "130610002612000000000000000156",
+    "uniqueDesignation": "Eastern Theater Command - group armies",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "73rd Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "3rd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "14th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "86th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "91st Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "92nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "163rd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813030000000000000000",
+            "uniqueDesignation": "73rd Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813010200000000000000",
+            "uniqueDesignation": "73rd Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812170000000000000000",
+            "uniqueDesignation": "73rd Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "71st Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "2nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "35th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "160th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "178th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "179th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "235th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813030000000000000000",
+            "uniqueDesignation": "71st Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813010200000000000000",
+            "uniqueDesignation": "71st Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "72nd Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "5th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "10th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "34th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "85th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "90th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "124th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813030000000000000000",
+            "uniqueDesignation": "72nd Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813010200000000000000",
+            "uniqueDesignation": "72nd Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

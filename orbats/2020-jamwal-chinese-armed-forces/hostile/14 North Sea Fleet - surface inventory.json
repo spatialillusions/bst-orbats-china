@@ -1,0 +1,125 @@
+{
+  "options": {
+    "sidc": "130610000017010000000000000156",
+    "uniqueDesignation": "North Sea Fleet - surface inventory",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Liaoning",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 ship"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 055",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 ship"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 052D",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "6 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 051C",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 052",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 054A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "8 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 053H3",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 056/056A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "14 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 072A/072III",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "5 ships"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000017010000000000000000",
+        "uniqueDesignation": "Type 903A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 ships"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

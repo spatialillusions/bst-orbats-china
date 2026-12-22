@@ -1,0 +1,68 @@
+{
+  "options": {
+    "sidc": "130610002612000000000000000156",
+    "uniqueDesignation": "Northern Theater Command - group armies",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "78th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812170000000000000000",
+            "uniqueDesignation": "78th Special Combat Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "79th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Subunits unspecified"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "80th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610002112110200000000000000",
+            "uniqueDesignation": "116th Independent Mechanised Infantry Division",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

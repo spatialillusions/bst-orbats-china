@@ -1,0 +1,232 @@
+{
+  "options": {
+    "sidc": "130310000012000000000000000156",
+    "uniqueDesignation": "Simplified PLA command structure",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "additionalInformation": "CPC Central Committee",
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Central Military Commission",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "15 CMC subsidiary bodies",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000000000000620000000000",
+            "uniqueDesignation": "Joint Logistics Support Force",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Strategic Support Force HQ",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310000012000000000000000000",
+                "uniqueDesignation": "Operational units",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000013070000000000000000",
+            "uniqueDesignation": "Rocket Force HQ",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310000013070000000000000000",
+                "uniqueDesignation": "Operational units",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000012070000000000000000",
+            "uniqueDesignation": "Air Force HQ",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310002612070000000000000000",
+                "uniqueDesignation": "Theater Command Air Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#a2e3e7"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310000012070000000000000000",
+                    "uniqueDesignation": "Operational units",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#a2e3e7"
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000017010000000000000000",
+            "uniqueDesignation": "Navy HQ",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#66c6f0"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310002617010000000000000000",
+                "uniqueDesignation": "Theater Command Navy",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#66c6f0"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310000017010000000000000000",
+                    "uniqueDesignation": "Operational units",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#66c6f0"
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Army HQ",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310002612000000000000000000",
+                "uniqueDesignation": "Theater Command Army",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310000012000000000000000000",
+                    "uniqueDesignation": "Operational units",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310002612000000000000000000",
+            "uniqueDesignation": "Theater commands",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Also direct theater branches",
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

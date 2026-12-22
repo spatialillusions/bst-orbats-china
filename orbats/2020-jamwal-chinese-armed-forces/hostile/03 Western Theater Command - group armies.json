@@ -1,0 +1,334 @@
+{
+  "options": {
+    "sidc": "130610002612000000000000000156",
+    "uniqueDesignation": "Western Theater Command - group armies",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "76th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "17th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Uncertain"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "56th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812050000000000000000",
+            "uniqueDesignation": "62nd Heavy Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "149th Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812000000000000000000",
+            "uniqueDesignation": "182nd Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812170000000000000000",
+            "uniqueDesignation": "76th Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813030000000000000000",
+            "uniqueDesignation": "76th Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813010200000000000000",
+            "uniqueDesignation": "76th Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812050000000000000000",
+            "uniqueDesignation": "12th Armoured Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001814070009000000000000",
+            "uniqueDesignation": "Engineer Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812060000000000000000",
+            "uniqueDesignation": "Army Aviation Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130610002212000000000000000000",
+        "uniqueDesignation": "77th Group Army",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812050000000000000000",
+            "uniqueDesignation": "139th Heavy Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3–4 infantry battalions"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110200000000000000",
+            "uniqueDesignation": "181st Medium Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610001612110000000000000000",
+                "uniqueDesignation": "Infantry Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "additionalInformation": "1 of 4"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610001612110000000000000000",
+                "uniqueDesignation": "Infantry Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "additionalInformation": "2 of 4"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610001612110000000000000000",
+                "uniqueDesignation": "Infantry Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "additionalInformation": "3 of 4"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610001612110000000000000000",
+                "uniqueDesignation": "Infantry Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "additionalInformation": "4 of 4"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610001613010200000000000000",
+                "uniqueDesignation": "7th Air Defence Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130610001613030000000000000000",
+                "uniqueDesignation": "6th Artillery Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130610001812110200000000000000",
+            "uniqueDesignation": "39th Medium Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110000000000000000",
+            "uniqueDesignation": "40th Mountain Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110000000000000000",
+            "uniqueDesignation": "55th Light Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110000000000000000",
+            "uniqueDesignation": "150th Light Combined Arms Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812060000000000000000",
+            "uniqueDesignation": "77th Army Aviation Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812170000000000000000",
+            "uniqueDesignation": "77th Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813030000000000000000",
+            "uniqueDesignation": "77th Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001813010200000000000000",
+            "uniqueDesignation": "77th Air Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001800000000620000000000",
+            "uniqueDesignation": "77th Service Support Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001814070009000000000000",
+            "uniqueDesignation": "77th Engineering Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

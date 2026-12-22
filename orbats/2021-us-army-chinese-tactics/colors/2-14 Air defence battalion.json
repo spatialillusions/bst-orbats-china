@@ -1,0 +1,92 @@
+{
+  "options": {
+    "sidc": "130310001613010200000000000156",
+    "uniqueDesignation": "Air defence battalion",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#fe3334",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310001512000000000000000000",
+        "uniqueDesignation": "Command Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001513010200000000000000",
+        "uniqueDesignation": "Self-Propelled AA Gun Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 3",
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001513010200000000000000",
+        "uniqueDesignation": "Self-Propelled AA Gun Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 3",
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001513010200000000000000",
+        "uniqueDesignation": "Self-Propelled AA Gun Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 3",
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001513010200000000000000",
+        "uniqueDesignation": "Short Range Air Defence Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001500000000620000000000",
+        "uniqueDesignation": "Support Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#d97600"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

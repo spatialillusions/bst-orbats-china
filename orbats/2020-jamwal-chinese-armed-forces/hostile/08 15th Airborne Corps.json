@@ -1,0 +1,105 @@
+{
+  "options": {
+    "sidc": "130610002212110000000100000156",
+    "uniqueDesignation": "15th Airborne Corps",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "127th Independent Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "128th Independent Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "130th Independent Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "131st Independent Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "133rd Independent Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "134th Independent Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812170000000000000000",
+        "uniqueDesignation": "Special Operations Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Strategic Support Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812070000000000000000",
+        "uniqueDesignation": "Aviation Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

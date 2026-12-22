@@ -1,0 +1,86 @@
+{
+  "options": {
+    "sidc": "130610000012000000000000000156",
+    "uniqueDesignation": "CMC Joint Operations Command Center",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610002612000000000000000000",
+        "uniqueDesignation": "Theater Joint Operations Command Center",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Land Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000017010000000000000000",
+            "uniqueDesignation": "Maritime Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000012070000000000000000",
+            "uniqueDesignation": "Air Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000013070000000000000000",
+            "uniqueDesignation": "Conventional Missile Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000000000000620000000000",
+            "uniqueDesignation": "Joint Logistics Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Multidomain Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

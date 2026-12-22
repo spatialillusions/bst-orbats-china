@@ -1,0 +1,563 @@
+{
+  "options": {
+    "sidc": "130310000013070000000000000156",
+    "uniqueDesignation": "PLA Rocket Force - base roster",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#fe3334",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 61",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 611",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 612",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 613",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 614",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 615",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 616",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 617",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 62",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 621",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 622",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 623",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 624",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 625",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 626",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 627",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 63",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 631",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 632",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 633",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 634",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 635",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 636",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 637",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 64",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 641",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 642",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 643",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 644",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 645",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 646",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 65",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 651",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 652",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 653",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 654",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 66",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 661",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 662",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 663",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 664",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 665",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Details uncertain",
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813070000000000000000",
+            "uniqueDesignation": "Brigade 666",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000013070000000000000000",
+        "uniqueDesignation": "Base 67",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

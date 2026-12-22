@@ -1,0 +1,158 @@
+{
+  "options": {
+    "sidc": "130610000012000000000000000156",
+    "uniqueDesignation": "Coastal defence brigades by theater",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610002612000000000000000000",
+        "uniqueDesignation": "Northern Theater Command",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 4"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 4"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 4"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "4 of 4"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130610002612000000000000000000",
+        "uniqueDesignation": "Eastern Theater Command",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 4"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 4"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 4"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "4 of 4"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130610002612000000000000000000",
+        "uniqueDesignation": "Southern Theater Command",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 2"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001812110100000000000000",
+            "uniqueDesignation": "Coastal Defence Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 2"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

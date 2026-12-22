@@ -1,0 +1,141 @@
+{
+  "options": {
+    "sidc": "130310002212110000000100000156",
+    "uniqueDesignation": "Airborne corps",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#5baa5b",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812110000000100000000",
+        "uniqueDesignation": "Airborne Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812110000000100000000",
+        "uniqueDesignation": "Airborne Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812110000000100000000",
+        "uniqueDesignation": "Airborne Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812110000000100000000",
+        "uniqueDesignation": "Airborne Infantry Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812110200000000000000",
+        "uniqueDesignation": "Mechanised Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812110047000000000000",
+        "uniqueDesignation": "Air Assault Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001800000000620000000000",
+        "uniqueDesignation": "Service Support Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#d97600"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812170000000000000000",
+        "uniqueDesignation": "Special Operations Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812070000000000000000",
+        "uniqueDesignation": "Air Transport Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

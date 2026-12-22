@@ -1,0 +1,160 @@
+{
+  "options": {
+    "sidc": "130310002212110100000000000156",
+    "uniqueDesignation": "PLA Navy Marine Corps by theater",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#5baa5b",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Southern theater",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001812110100000000000000",
+            "uniqueDesignation": "1st Marine Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Zhanjiang, Guangdong",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812110100000000000000",
+            "uniqueDesignation": "2nd Marine Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Zhanjiang, Guangdong",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812170000000000000000",
+            "uniqueDesignation": "Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Sanya, Hainan",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Eastern theater",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001812110100000000000000",
+            "uniqueDesignation": "3rd Marine Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Jinjiang, Fujian",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812110100000000000000",
+            "uniqueDesignation": "4th Marine Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Jieyang, Guangdong",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Northern theater",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001812110100000000000000",
+            "uniqueDesignation": "5th Marine Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Qingdao, Shandong",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812110100000000000000",
+            "uniqueDesignation": "6th Marine Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Qingdao and Yantai, Shandong",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812060000000000000000",
+            "uniqueDesignation": "Naval Shipborne Aviation Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Zhucheng, Shandong",
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

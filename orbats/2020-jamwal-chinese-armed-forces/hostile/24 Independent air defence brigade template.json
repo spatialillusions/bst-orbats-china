@@ -1,0 +1,35 @@
+{
+  "options": {
+    "sidc": "130610001813010200000000000156",
+    "uniqueDesignation": "Independent air defence brigade template",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Anti-Aircraft Gun Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610000013010200000000000000",
+        "uniqueDesignation": "12 FM-90 systems",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,96 @@
+{
+  "options": {
+    "sidc": "130310000012000000000000000156",
+    "uniqueDesignation": "PLA Army chain of command",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "additionalInformation": "Central Military Commission",
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310002612000000000000000000",
+        "uniqueDesignation": "Theater Command",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310002612000000000000000000",
+            "uniqueDesignation": "Theater Command Army",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Also reports to Army HQ",
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310002212000000000000000000",
+                "uniqueDesignation": "Group Army",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": [
+                    {
+                      "options": {
+                        "sidc": "130310001612000000000000000000",
+                        "uniqueDesignation": "Combined Arms Battalion",
+                        "range": "",
+                        "modifierColor": "",
+                        "styleFill": false,
+                        "color": "Custom Color",
+                        "fillColor": "#f7f7f7"
+                      },
+                      "subOrganizations": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Army HQ",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Shares theater army control",
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

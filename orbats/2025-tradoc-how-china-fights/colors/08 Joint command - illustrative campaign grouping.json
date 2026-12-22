@@ -1,0 +1,506 @@
+{
+  "options": {
+    "sidc": "130310000012000000000000000156",
+    "uniqueDesignation": "Joint command - illustrative campaign grouping",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310002612000000000000000000",
+        "uniqueDesignation": "Theater Joint Operations Command Center",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Land Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310002212000000000000000000",
+                "uniqueDesignation": "Group Army",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "1 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "2 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "3 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "4 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "5 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812000000000000000000",
+                    "uniqueDesignation": "Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "6 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812170000000000000000",
+                    "uniqueDesignation": "Special Operations Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001813030000000000000000",
+                    "uniqueDesignation": "Artillery Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#fe3334"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001813010200000000000000",
+                    "uniqueDesignation": "Air Defence Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#fe3334"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001814070009000000000000",
+                    "uniqueDesignation": "Engineer and Chemical Defence Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#f7f7f7"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812060000000000000000",
+                    "uniqueDesignation": "Army Aviation Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#a2e3e7"
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            },
+            {
+              "options": {
+                "sidc": "130310000012000000000000000000",
+                "uniqueDesignation": "First wave grouping",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Amphibious Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "1 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Amphibious Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "2 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Amphibious Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "3 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Amphibious Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "4 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Amphibious Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "5 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Amphibious Combined Arms Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "6 of 6",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Marine Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "1 of 2",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110100000000000000",
+                    "uniqueDesignation": "Marine Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "additionalInformation": "2 of 2",
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110000000100000000",
+                    "uniqueDesignation": "Airborne Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812110000000100000000",
+                    "uniqueDesignation": "Light Airborne Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                },
+                {
+                  "options": {
+                    "sidc": "130310001812170000000000000000",
+                    "uniqueDesignation": "Airborne Special Operations Brigade",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#5baa5b"
+                  },
+                  "subOrganizations": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000017010000000000000000",
+            "uniqueDesignation": "Maritime Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#66c6f0"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310000017010000000000000000",
+                "uniqueDesignation": "PLA Navy",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#66c6f0"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000017010000000000000000",
+                "uniqueDesignation": "China Coast Guard",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#66c6f0"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000017010000000000000000",
+                "uniqueDesignation": "Maritime Militia",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#66c6f0"
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000012070000000000000000",
+            "uniqueDesignation": "Air Operations Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310000012070000000000000000",
+                "uniqueDesignation": "PLA Air Force",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#a2e3e7"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000012070000000000000000",
+                "uniqueDesignation": "Naval Aviation",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#a2e3e7"
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000013070000000000000000",
+            "uniqueDesignation": "Conventional Missile Subcenter",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310000013070000000000000000",
+                "uniqueDesignation": "Short range ballistic",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000013070000000000000000",
+                "uniqueDesignation": "Medium range ballistic",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000013070000000000000000",
+                "uniqueDesignation": "Intermediate range ballistic",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000013070000000000000000",
+                "uniqueDesignation": "Intercontinental ballistic",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310000013070000000000000000",
+                "uniqueDesignation": "Ground launched cruise",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

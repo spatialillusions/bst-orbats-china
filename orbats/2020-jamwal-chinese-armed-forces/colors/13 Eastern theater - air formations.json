@@ -1,0 +1,138 @@
+{
+  "options": {
+    "sidc": "130310000012070000000000000156",
+    "uniqueDesignation": "Eastern theater - air formations",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#a2e3e7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "7th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "8th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "9th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "40th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "41st Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "42nd Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112070000000000000000",
+        "uniqueDesignation": "10th Bomber Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112070000000000000000",
+        "uniqueDesignation": "26th Special Mission Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "83rd Attack Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000012190000000000000000",
+        "uniqueDesignation": "180th UAV unit",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Type uncertain",
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

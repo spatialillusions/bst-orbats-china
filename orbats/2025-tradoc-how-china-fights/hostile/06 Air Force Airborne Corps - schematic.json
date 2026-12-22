@@ -1,0 +1,90 @@
+{
+  "options": {
+    "sidc": "130610002212110000000100000156",
+    "uniqueDesignation": "Air Force Airborne Corps - schematic",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001812110200000000000000",
+        "uniqueDesignation": "Mechanised Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110200000000000000",
+        "uniqueDesignation": "Mechanised Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "Light Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "Light Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110000000100000000",
+        "uniqueDesignation": "Light Airborne Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812110047000000000000",
+        "uniqueDesignation": "Air Assault Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812170000000000000000",
+        "uniqueDesignation": "Special Operations Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

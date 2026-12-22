@@ -1,0 +1,67 @@
+{
+  "options": {
+    "sidc": "130610001612130000000000000156",
+    "uniqueDesignation": "Reconnaissance battalion",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512130000000000000000",
+        "uniqueDesignation": "Mounted Reconnaissance Troop",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512130000000000000000",
+        "uniqueDesignation": "Mounted Reconnaissance Troop",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001500000050000000000000",
+        "uniqueDesignation": "Battlefield Surveillance Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512190000000000000000",
+        "uniqueDesignation": "UAS Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

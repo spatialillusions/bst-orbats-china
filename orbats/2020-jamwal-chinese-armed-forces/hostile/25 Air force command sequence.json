@@ -1,0 +1,69 @@
+{
+  "options": {
+    "sidc": "130610000012070000000000000156",
+    "uniqueDesignation": "Air force command sequence",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012070000000000000000",
+        "uniqueDesignation": "Military Region Air Force HQ",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610000012070000000000000000",
+            "uniqueDesignation": "Base",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130610001812080000000000000000",
+                "uniqueDesignation": "Air Brigade",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130610001612080000000000000000",
+                    "uniqueDesignation": "Flight Group",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false
+                  },
+                  "subOrganizations": [
+                    {
+                      "options": {
+                        "sidc": "130610000012080000000000000000",
+                        "uniqueDesignation": "Flight Squadron",
+                        "range": "",
+                        "modifierColor": "",
+                        "styleFill": false
+                      },
+                      "subOrganizations": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

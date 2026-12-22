@@ -1,0 +1,308 @@
+{
+  "options": {
+    "sidc": "130310002612000000000000000156",
+    "uniqueDesignation": "Xinjiang Military District - selected divisions",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310002112110000000000000000",
+        "uniqueDesignation": "4th Motorised Infantry Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112110200000000000000",
+        "uniqueDesignation": "6th Highland Mechanised Infantry Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001712110200000000000000",
+            "uniqueDesignation": "7th Mechanised Infantry Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712110200000000000000",
+            "uniqueDesignation": "18th Mechanised Infantry Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712050000000000000000",
+            "uniqueDesignation": "Unidentified Armoured Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#ffd00c"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001713030000000000000000",
+            "uniqueDesignation": "Field Artillery Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001614070009000000000000",
+            "uniqueDesignation": "Combat Engineer Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001615050000000000000000",
+            "uniqueDesignation": "Electronic Warfare Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001614010000000000000000",
+            "uniqueDesignation": "CBRN Defence Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001512110000000000000000",
+            "uniqueDesignation": "HQ Security Infantry Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001413010200000000000000",
+            "uniqueDesignation": "HQ Air Defence Platoon",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612130000000000000000",
+            "uniqueDesignation": "Reconnaissance Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712070000000000000000",
+            "uniqueDesignation": "Aviation Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001713010200000000000000",
+            "uniqueDesignation": "Anti-Aircraft Artillery Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310001613010200000000000000",
+                "uniqueDesignation": "Gun Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310001613010200000000000000",
+                "uniqueDesignation": "Missile Battalion",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#fe3334"
+              },
+              "subOrganizations": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310002112110000000000000000",
+        "uniqueDesignation": "8th Motorised Infantry Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001712000000000000000000",
+            "uniqueDesignation": "1st Independent Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712000000000000000000",
+            "uniqueDesignation": "2nd Independent Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712110000000000000000",
+            "uniqueDesignation": "12th Border Defence Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712110000000000000000",
+            "uniqueDesignation": "13th Border Defence Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001813030000000000000000",
+            "uniqueDesignation": "Artillery Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001812170000000000000000",
+            "uniqueDesignation": "Special Operations Brigade",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310002112110000000000000000",
+        "uniqueDesignation": "11th Motorised Infantry Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

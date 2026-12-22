@@ -1,0 +1,98 @@
+{
+  "options": {
+    "sidc": "130610001812110100000000000156",
+    "uniqueDesignation": "PLA Navy Marine Corps brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110100000000000000",
+        "uniqueDesignation": "Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110100000000000000",
+        "uniqueDesignation": "Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110100000000000000",
+        "uniqueDesignation": "Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030100000000000000",
+        "uniqueDesignation": "Self-Propelled Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613070000000000000000",
+        "uniqueDesignation": "Missile Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612000000000000000000",
+        "uniqueDesignation": "Combat Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001600000000620000000000",
+        "uniqueDesignation": "Service Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

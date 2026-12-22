@@ -1,0 +1,105 @@
+{
+  "options": {
+    "sidc": "130610001812110100000000000156",
+    "uniqueDesignation": "Marine combined arms brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001612110100000000000000",
+        "uniqueDesignation": "1st Amphibious Mechanised Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110100000000000000",
+        "uniqueDesignation": "2nd Amphibious Mechanised Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110200000000000000",
+        "uniqueDesignation": "3rd Light Mechanised Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110047000000000000",
+        "uniqueDesignation": "Air Assault Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612130000000000000000",
+        "uniqueDesignation": "Reconnaissance Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030000000000000000",
+        "uniqueDesignation": "Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612000000000000000000",
+        "uniqueDesignation": "Operational Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001600000000620000000000",
+        "uniqueDesignation": "Service Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,238 @@
+{
+  "options": {
+    "sidc": "130310000017010000000000000156",
+    "uniqueDesignation": "South Sea Fleet - surface inventory",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#66c6f0",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Shandong",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 ship",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 072A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "6 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 072III",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 ship",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 072II",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 071",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "5 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 052D",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 052C",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 052B",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 051B",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 ship",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 054A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "10 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 053H3",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 053H1",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 056",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 056A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "17 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 904B/904A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 903/903A",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 ships",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310000017010000000000000000",
+        "uniqueDesignation": "Type 908",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 ship",
+        "color": "Custom Color",
+        "fillColor": "#66c6f0"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,77 @@
+{
+  "options": {
+    "sidc": "130610001813010200000000000156",
+    "uniqueDesignation": "Air defence brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001512000000000000000000",
+        "uniqueDesignation": "Command Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Medium Range SAM Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Short Range Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Short Range Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001615050000000000000000",
+        "uniqueDesignation": "Electronic Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001500000000620000000000",
+        "uniqueDesignation": "Support Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

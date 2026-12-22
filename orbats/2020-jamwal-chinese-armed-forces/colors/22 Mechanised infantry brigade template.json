@@ -1,0 +1,169 @@
+{
+  "options": {
+    "sidc": "130310001812110200000000000156",
+    "uniqueDesignation": "Mechanised infantry brigade template",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#5baa5b",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 4",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001613030100000000000000",
+        "uniqueDesignation": "Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001614070009000000000000",
+        "uniqueDesignation": "Engineer Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001611100000000000000000",
+        "uniqueDesignation": "Signals Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001612050000000000000000",
+        "uniqueDesignation": "Tank Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#ffd00c"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Headquarters",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001512050000000000000000",
+            "uniqueDesignation": "Tank Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 3",
+            "color": "Custom Color",
+            "fillColor": "#ffd00c"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001512050000000000000000",
+            "uniqueDesignation": "Tank Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 3",
+            "color": "Custom Color",
+            "fillColor": "#ffd00c"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001512050000000000000000",
+            "uniqueDesignation": "Tank Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 3",
+            "color": "Custom Color",
+            "fillColor": "#ffd00c"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,105 @@
+{
+  "options": {
+    "sidc": "130310001612050000000000000156",
+    "uniqueDesignation": "Heavy combined arms battalion",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#ffd00c",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512050000000000000000",
+        "uniqueDesignation": "Tank Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2",
+        "color": "Custom Color",
+        "fillColor": "#ffd00c"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512050000000000000000",
+        "uniqueDesignation": "Tank Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2",
+        "color": "Custom Color",
+        "fillColor": "#ffd00c"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512110200000000000000",
+        "uniqueDesignation": "Mechanised Infantry Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001512110200000000000000",
+        "uniqueDesignation": "Mechanised Infantry Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001513030000000000000000",
+        "uniqueDesignation": "Firepower Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001500000000620000000000",
+        "uniqueDesignation": "Service Support Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#d97600"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

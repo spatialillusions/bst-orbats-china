@@ -1,0 +1,119 @@
+{
+  "options": {
+    "sidc": "130610001812050000000000000156",
+    "uniqueDesignation": "Heavy combined arms brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612050000000000000000",
+        "uniqueDesignation": "Armoured Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612050000000000000000",
+        "uniqueDesignation": "Armoured Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612050000000000000000",
+        "uniqueDesignation": "Armoured Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612050000000000000000",
+        "uniqueDesignation": "Armoured Combined Arms Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612130000000000000000",
+        "uniqueDesignation": "Reconnaissance Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030100000000000000",
+        "uniqueDesignation": "Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612000000000000000000",
+        "uniqueDesignation": "Operational Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001600000000620000000000",
+        "uniqueDesignation": "Service Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

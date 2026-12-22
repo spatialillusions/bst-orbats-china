@@ -1,0 +1,78 @@
+{
+  "options": {
+    "sidc": "130610001612110000000000000156",
+    "uniqueDesignation": "Light combined arms battalion",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512110000000000000000",
+        "uniqueDesignation": "Motorised Infantry Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512110000000000000000",
+        "uniqueDesignation": "Motorised Infantry Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512110000000000000000",
+        "uniqueDesignation": "Motorised Infantry Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001513030000000000000000",
+        "uniqueDesignation": "Firepower Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001500000000620000000000",
+        "uniqueDesignation": "Service Support Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

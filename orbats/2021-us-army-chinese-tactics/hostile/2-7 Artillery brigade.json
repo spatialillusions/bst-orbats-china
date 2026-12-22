@@ -1,0 +1,97 @@
+{
+  "options": {
+    "sidc": "130610001813030000000000000156",
+    "uniqueDesignation": "Artillery brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001512000000000000000000",
+        "uniqueDesignation": "Command Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030100000000000000",
+        "uniqueDesignation": "Howitzer Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030100000000000000",
+        "uniqueDesignation": "Howitzer Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030041000000000000",
+        "uniqueDesignation": "Light Rocket Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030041000000000000",
+        "uniqueDesignation": "Heavy Rocket Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512130000000000000000",
+        "uniqueDesignation": "Target Acquisition Battery",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512190000000000000000",
+        "uniqueDesignation": "UAS Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001500000000620000000000",
+        "uniqueDesignation": "Support Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

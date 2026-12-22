@@ -1,0 +1,111 @@
+{
+  "options": {
+    "sidc": "130610001812060000000000000156",
+    "uniqueDesignation": "Army aviation brigade",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000012000000000000000000",
+        "uniqueDesignation": "Headquarters",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Reconnaissance Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Utility Helicopter Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Utility Helicopter Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Utility Helicopter Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Utility Helicopter Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Attack Helicopter Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612060000000000000000",
+        "uniqueDesignation": "Attack Helicopter Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 2"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001600000000620000000000",
+        "uniqueDesignation": "Aviation Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -1,0 +1,119 @@
+{
+  "options": {
+    "sidc": "130610001812110000000000000156",
+    "uniqueDesignation": "Light combined arms brigade template",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001612110000000000000000",
+        "uniqueDesignation": "Motorised Light Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110000000000000000",
+        "uniqueDesignation": "Motorised Light Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110000000000000000",
+        "uniqueDesignation": "Motorised Light Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 3"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110000000000000000",
+        "uniqueDesignation": "High Mobility Infantry Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030000000000000000",
+        "uniqueDesignation": "Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613010200000000000000",
+        "uniqueDesignation": "Air Defence Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612000000000000000000",
+        "uniqueDesignation": "Combat Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001600000000620000000000",
+        "uniqueDesignation": "Logistic Support Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Uncertain"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612130000000000000000",
+        "uniqueDesignation": "Reconnaissance Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001512000000000000000000",
+        "uniqueDesignation": "Guard and Service Company",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

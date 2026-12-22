@@ -1,0 +1,141 @@
+{
+  "options": {
+    "sidc": "130610002212000000000000000156",
+    "uniqueDesignation": "Group army - maneuver and support",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Combined Arms Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 6"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Combined Arms Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 6"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Combined Arms Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 6"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Combined Arms Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 6"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Combined Arms Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "5 of 6"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812000000000000000000",
+        "uniqueDesignation": "Combined Arms Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "6 of 6"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812170000000000000000",
+        "uniqueDesignation": "Special Operations Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001813030000000000000000",
+        "uniqueDesignation": "Artillery Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001813010200000000000000",
+        "uniqueDesignation": "Air Defence Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001814070009000000000000",
+        "uniqueDesignation": "Engineer and Chemical Defence Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001812060000000000000000",
+        "uniqueDesignation": "Army Aviation Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001800000000620000000000",
+        "uniqueDesignation": "Sustainment Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

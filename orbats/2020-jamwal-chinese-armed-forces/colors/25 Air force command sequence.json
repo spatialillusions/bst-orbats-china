@@ -1,0 +1,81 @@
+{
+  "options": {
+    "sidc": "130310000012070000000000000156",
+    "uniqueDesignation": "Air force command sequence",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#a2e3e7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310000012070000000000000000",
+        "uniqueDesignation": "Military Region Air Force HQ",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310000012070000000000000000",
+            "uniqueDesignation": "Base",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310001812080000000000000000",
+                "uniqueDesignation": "Air Brigade",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#a2e3e7"
+              },
+              "subOrganizations": [
+                {
+                  "options": {
+                    "sidc": "130310001612080000000000000000",
+                    "uniqueDesignation": "Flight Group",
+                    "range": "",
+                    "modifierColor": "",
+                    "styleFill": false,
+                    "color": "Custom Color",
+                    "fillColor": "#a2e3e7"
+                  },
+                  "subOrganizations": [
+                    {
+                      "options": {
+                        "sidc": "130310000012080000000000000000",
+                        "uniqueDesignation": "Flight Squadron",
+                        "range": "",
+                        "modifierColor": "",
+                        "styleFill": false,
+                        "color": "Custom Color",
+                        "fillColor": "#a2e3e7"
+                      },
+                      "subOrganizations": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

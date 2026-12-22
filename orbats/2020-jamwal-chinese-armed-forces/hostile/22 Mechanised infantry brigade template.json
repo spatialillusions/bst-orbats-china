@@ -1,0 +1,143 @@
+{
+  "options": {
+    "sidc": "130610001812110200000000000156",
+    "uniqueDesignation": "Mechanised infantry brigade template",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612110200000000000000",
+        "uniqueDesignation": "Mechanised Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "4 of 4"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001613030100000000000000",
+        "uniqueDesignation": "Artillery Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001614070009000000000000",
+        "uniqueDesignation": "Engineer Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001611100000000000000000",
+        "uniqueDesignation": "Signals Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130610001612050000000000000000",
+        "uniqueDesignation": "Tank Battalion",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610000012000000000000000000",
+            "uniqueDesignation": "Headquarters",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001512050000000000000000",
+            "uniqueDesignation": "Tank Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 3"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001512050000000000000000",
+            "uniqueDesignation": "Tank Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 3"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610001512050000000000000000",
+            "uniqueDesignation": "Tank Company",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 3"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

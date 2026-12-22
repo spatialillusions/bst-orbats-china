@@ -1,0 +1,129 @@
+{
+  "options": {
+    "sidc": "130310000012070000000000000156",
+    "uniqueDesignation": "Western theater - air formations",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#a2e3e7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "16th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812080000000000000000",
+        "uniqueDesignation": "112th Fighter Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812190000000000000000",
+        "uniqueDesignation": "178th UAV Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Uncertain",
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112070000000000000000",
+        "uniqueDesignation": "36th Bomber Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Uncertain",
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001712070000000000000000",
+            "uniqueDesignation": "108th Air Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310002112070000000000000000",
+        "uniqueDesignation": "4th Transport Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001712070000000000000000",
+            "uniqueDesignation": "10th Air Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712070000000000000000",
+            "uniqueDesignation": "11th Air Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001712070000000000000000",
+            "uniqueDesignation": "12th Air Regiment",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#a2e3e7"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

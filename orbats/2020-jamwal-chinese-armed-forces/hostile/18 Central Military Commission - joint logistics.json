@@ -1,0 +1,81 @@
+{
+  "options": {
+    "sidc": "130610000012000000000000000156",
+    "uniqueDesignation": "Central Military Commission - joint logistics",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130610000000000000620000000000",
+        "uniqueDesignation": "Wuhan Joint Logistics Support Base",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130610000000000000620000000000",
+            "uniqueDesignation": "Wuxi Joint Logistics Support Centre",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Eastern theater"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000000000000620000000000",
+            "uniqueDesignation": "Guilin Joint Logistics Support Centre",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Southern theater"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000000000000620000000000",
+            "uniqueDesignation": "Xining Joint Logistics Support Centre",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Western theater"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000000000000620000000000",
+            "uniqueDesignation": "Shenyang Joint Logistics Support Centre",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Northern theater"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130610000000000000620000000000",
+            "uniqueDesignation": "Zhengzhou Joint Logistics Support Centre",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "Central theater"
+          },
+          "subOrganizations": []
+        }
+      ]
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}
