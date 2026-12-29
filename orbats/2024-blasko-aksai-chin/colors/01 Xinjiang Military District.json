@@ -1,0 +1,249 @@
+{
+  "options": {
+    "sidc": "130310002612000000000000000156",
+    "uniqueDesignation": "Xinjiang Military District",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "color": "Custom Color",
+    "fillColor": "#f7f7f7",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310002112100000000000000000",
+        "uniqueDesignation": "4th Combined Arms Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112100000000000000000",
+        "uniqueDesignation": "6th Combined Arms Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112100000000000000000",
+        "uniqueDesignation": "8th Combined Arms Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002112100000000000000000",
+        "uniqueDesignation": "11th Combined Arms Division",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310002212000000000000000000",
+        "uniqueDesignation": "Nanjiang Military District",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Hotan Military Subdistrict",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310001720020000000000000000",
+                "uniqueDesignation": "Border Defence Regiment",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": []
+            }
+          ]
+        },
+        {
+          "options": {
+            "sidc": "130310000012000000000000000000",
+            "uniqueDesignation": "Ngari Military Subdistrict",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": [
+            {
+              "options": {
+                "sidc": "130310001720020000000000000000",
+                "uniqueDesignation": "Border Defence Regiment",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "color": "Custom Color",
+                "fillColor": "#f7f7f7"
+              },
+              "subOrganizations": []
+            },
+            {
+              "options": {
+                "sidc": "130310001612000000000000000000",
+                "uniqueDesignation": "Patrol Boat Squadron",
+                "range": "",
+                "modifierColor": "",
+                "styleFill": false,
+                "additionalInformation": "Battalion equivalent",
+                "color": "Custom Color",
+                "fillColor": "#66c6f0"
+              },
+              "subOrganizations": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310001813030000000000000000",
+        "uniqueDesignation": "Artillery Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001813010000000000000000",
+        "uniqueDesignation": "Air Defence Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812060000000000000000",
+        "uniqueDesignation": "Army Aviation Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#a2e3e7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812170000000000000000",
+        "uniqueDesignation": "Special Operations Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001815050000000000000000",
+        "uniqueDesignation": "Electronic Countermeasures Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001811100000000000000000",
+        "uniqueDesignation": "Information Support Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001812130000000000000000",
+        "uniqueDesignation": "Intelligence and Reconnaissance Brigade",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001714070000000000000000",
+        "uniqueDesignation": "Engineer Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001714010000000000000000",
+        "uniqueDesignation": "Chemical Defence Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#f7f7f7"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

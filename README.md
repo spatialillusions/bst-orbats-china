@@ -13,6 +13,7 @@ Select a publication for its original sources, diagram references and downloads.
 | 2020 · [Chinese Armed Forces Order of Battle (ORBAT)](orbats/2020-jamwal-chinese-armed-forces/README.md) | Named group armies, regional air lists, fleet inventories and support forces | 25 |
 | 2021 · [Chinese Tactics](orbats/2021-us-army-chinese-tactics/README.md) | Command relationships, group army, brigade and battalion templates | 18 |
 | 2021 · [The New Chinese Marine Corps](orbats/2021-cmsi-new-chinese-marine-corps/README.md) | Eight named Marine Corps formations and a brigade template | 2 |
+| 2024 · [PLA Army organisation in Xinjiang and Tibet](orbats/2024-blasko-aksai-chin/README.md) | Two military districts and a combined arms division template | 3 |
 | 2025 · [How China Fights in Large-Scale Combat Operations](orbats/2025-tradoc-how-china-fights/README.md) | National structure, joint command and ground force examples | 8 |
 
 ## Cite a model

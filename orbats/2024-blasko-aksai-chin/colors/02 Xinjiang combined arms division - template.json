@@ -1,0 +1,310 @@
+{
+  "options": {
+    "sidc": "130310002112100000000000000156",
+    "uniqueDesignation": "Xinjiang combined arms division",
+    "range": "",
+    "modifierColor": "",
+    "styleFill": false,
+    "additionalInformation": "Organisational template",
+    "color": "Custom Color",
+    "fillColor": "#5baa5b",
+    "country_flag": "CHN",
+    "full_frame_flag": false
+  },
+  "subOrganizations": [
+    {
+      "options": {
+        "sidc": "130310001712100000000000000000",
+        "uniqueDesignation": "Combined Arms Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "1 of 3",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001613030000000000000000",
+            "uniqueDesignation": "Firepower Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612000000000000000000",
+            "uniqueDesignation": "Operational Support Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001600000000620000000000",
+            "uniqueDesignation": "Service Support Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310001712100000000000000000",
+        "uniqueDesignation": "Combined Arms Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "2 of 3",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001613030000000000000000",
+            "uniqueDesignation": "Firepower Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612000000000000000000",
+            "uniqueDesignation": "Operational Support Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001600000000620000000000",
+            "uniqueDesignation": "Service Support Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310001712100000000000000000",
+        "uniqueDesignation": "Combined Arms Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "3 of 3",
+        "color": "Custom Color",
+        "fillColor": "#5baa5b"
+      },
+      "subOrganizations": [
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "1 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "2 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612100000000000000000",
+            "uniqueDesignation": "Combined Arms Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "additionalInformation": "3 of 3",
+            "color": "Custom Color",
+            "fillColor": "#5baa5b"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001613030000000000000000",
+            "uniqueDesignation": "Firepower Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#fe3334"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001612000000000000000000",
+            "uniqueDesignation": "Operational Support Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#f7f7f7"
+          },
+          "subOrganizations": []
+        },
+        {
+          "options": {
+            "sidc": "130310001600000000620000000000",
+            "uniqueDesignation": "Service Support Battalion",
+            "range": "",
+            "modifierColor": "",
+            "styleFill": false,
+            "color": "Custom Color",
+            "fillColor": "#d97600"
+          },
+          "subOrganizations": []
+        }
+      ]
+    },
+    {
+      "options": {
+        "sidc": "130310001713030000000000000000",
+        "uniqueDesignation": "Firepower Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "additionalInformation": "Artillery and air defence",
+        "color": "Custom Color",
+        "fillColor": "#fe3334"
+      },
+      "subOrganizations": []
+    },
+    {
+      "options": {
+        "sidc": "130310001700000000620000000000",
+        "uniqueDesignation": "Support Regiment",
+        "range": "",
+        "modifierColor": "",
+        "styleFill": false,
+        "color": "Custom Color",
+        "fillColor": "#d97600"
+      },
+      "subOrganizations": []
+    }
+  ],
+  "layout": "levels",
+  "commandLevels": 1
+}

@@ -8,6 +8,8 @@ Jaidev Jamwal (compilation). *Chinese Armed Forces Order of Battle (ORBAT)*. Ind
 
 This historical compilation lists formations under five theater commands. The PDF has no dated title page. The year follows the upload directory. The author marks many assignments as uncertain. Overlapping unit numbers, incomplete lists and earlier designations are preserved or flagged. Treat this as a record of what one compiler reported around 2020.
 
+For the later reorganisation of the four Xinjiang divisions and a separate account of Tibet’s brigades, see [Blasko’s 2024 assessment](../2024-blasko-aksai-chin/README.md). Models 06 and 07 retain Jamwal’s earlier designations and groupings.
+
 ## Battle Staff Tools files
 
 Page links count from the first PDF page, including covers. Select either JSON link and download the raw file. Hierarchies preserve the scope of each entry. A generic symbol is used where the role is unspecified.
